@@ -1,0 +1,16 @@
+# The Image Library of Babel — dependencies
+#
+# PyTorch must match your CUDA version. The versions below are what the
+# project was developed against (CUDA 13, RTX 50-series / Blackwell).
+#
+# IMPORTANT: install torch from the CUDA index, not plain PyPI, or you'll get
+# the CPU-only build and `mine` will refuse to run:
+#
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+#   pip install pillow
+#
+# For a different CUDA version, pick the matching index from
+# https://pytorch.org/get-started/locally/ (e.g. .../whl/cu124).
+
+torch>=2.13.0
+pillow>=10.0.0
